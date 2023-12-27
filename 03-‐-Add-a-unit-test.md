@@ -2,7 +2,7 @@
 |---|---|
 |Input must be added by developer|Comes up with inputs for your code, and may identify edge cases|
 
-In this section, you'll convert a unit test to fuzz test.
+In this section, you'll add a fuzz test.
 
 Fuzzing has limitations as well. In unit test, you could predict the expected outputs. In fuzz test, you can't.
 
